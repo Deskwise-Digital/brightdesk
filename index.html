@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrightDesk Digital – Virtual Assistant, Web Development &amp; Automation</title>
+<meta name="description" content="Virtual assistant services, website development, frontend and backend development, and business automation for growing businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f9fb; --surface:#ffffff; --ink:#16212b; --muted:#566573;
+  --line:#dde4ea; --brand:#0f6b6b; --brand-ink:#ffffff; --accent:#e8b53a;
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,-apple-system,Segoe UI,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1a22; --surface:#16242e; --ink:#eaf0f4; --muted:#9db0bd; --line:#27394607; --line:#2a3d4a; --brand:#4cc0b8; --brand-ink:#0b1a1f; --accent:#e8b53a;}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.3rem;text-decoration:none}
+.logo span{color:var(--brand)}
+nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:13px 26px;border-radius:6px;font-weight:600;text-decoration:none;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.08)}
+.hero{padding:88px 0 72px}
+.hero h1{font-family:var(--serif);font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.1;max-width:15em;letter-spacing:-.02em}
+.hero p{margin:22px 0 32px;max-width:36em;color:var(--muted);font-size:1.15rem}
+section{padding:72px 0}
+h2{font-family:var(--serif);font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:12px;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:38em;margin-bottom:40px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;border-top:1px solid var(--line)}
+.svc{padding:30px 28px 30px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:1.15rem;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:.98rem;margin-bottom:12px}
+.svc ul{list-style:none;padding:0;font-size:.93rem}
+.svc li{padding-left:18px;position:relative;margin:4px 0}
+.svc li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--accent)}
+.band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;counter-reset:s}
+.steps div{counter-increment:s}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--brand-ink);font-weight:600;margin-bottom:14px}
+.steps h3{font-size:1.05rem;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.96rem}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+@media(max-width:800px){.contact{grid-template-columns:1fr;gap:32px}nav a:not(.btn){display:none}}
+form{display:grid;gap:16px}
+label{font-weight:500;font-size:.95rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);width:100%}
+textarea{min-height:130px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+#status{min-height:1.5em;font-weight:500}
+#status.ok{color:var(--brand)} #status.err{color:#c0392b}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Bright<span>Desk</span></a>
+    <nav><a href="#services">Services</a><a href="#process">How it works</a><a class="btn" href="#contact" style="color:var(--brand-ink);padding:9px 18px">Get a quote</a></nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero"><div class="wrap">
+    <h1>Reliable help for your business, online and behind the scenes.</h1>
+    <p>Our team handles your admin, builds your website, and automates repetitive work, so you can spend your time on customers instead of chores.</p>
+    <a class="btn" href="#contact">Tell us what you need</a>
+  </div></div>
+
+  <section id="services" style="padding-top:24px"><div class="wrap">
+    <h2>Services</h2>
+    <p class="lead">Hire our team for a single task, a one-off project, or ongoing monthly support.</p>
+    <div class="services">
+      <div class="svc"><h3>Virtual assistant</h3><p>Day-to-day support that keeps your business organized.</p>
+        <ul><li>Email and calendar management</li><li>Data entry and research</li><li>Customer support and chat replies</li><li>Document and spreadsheet preparation</li></ul></div>
+      <div class="svc"><h3>Website development</h3><p>Fast, mobile-friendly sites that are easy to update.</p>
+        <ul><li>Business and portfolio websites</li><li>Landing pages</li><li>Online stores</li><li>Redesigns and maintenance</li></ul></div>
+      <div class="svc"><h3>Frontend development</h3><p>Clean, responsive interfaces people enjoy using.</p>
+        <ul><li>HTML, CSS and JavaScript</li><li>React and modern frameworks</li><li>Design-to-code builds</li><li>Performance and accessibility fixes</li></ul></div>
+      <div class="svc"><h3>Backend development</h3><p>The logic, data and integrations that power your app.</p>
+        <ul><li>APIs and databases</li><li>User accounts and payments</li><li>Third-party integrations</li><li>Bug fixes and server setup</li></ul></div>
+      <div class="svc"><h3>Business automation</h3><p>Connect your tools so routine work runs by itself.</p>
+        <ul><li>Lead and form-to-CRM workflows</li><li>Invoice and report automation</li><li>Email and notification flows</li><li>Custom scripts and integrations</li></ul></div>
+    </div>
+  </div></section>
+
+  <section id="process" class="band"><div class="wrap">
+    <h2>How it works</h2>
+    <p class="lead">A simple process with clear communication at every step.</p>
+    <div class="steps">
+      <div><h3>Tell us what you need</h3><p>Send a message with your goals. We reply within one business day.</p></div>
+      <div><h3>Get a clear quote</h3><p>You receive scope, timeline and price before any work begins.</p></div>
+      <div><h3>We get to work</h3><p>You see regular progress updates and can request changes.</p></div>
+      <div><h3>Review and launch</h3><p>We finalize together, and we stay available for follow-up support.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap contact">
+    <div>
+      <h2>Request a quote</h2>
+      <p class="lead" style="margin-bottom:0">Describe your project or the tasks you want off your plate. We'll reply by email with next steps.</p>
+    </div>
+    <form id="f" action="https://script.google.com/macros/s/AKfycbzhxIjkg14ElwiripdE95OSPoO8t0fyaAcAO7IMKPWTG2iOBqaxPmhat1W-m38OO1NxqQ/exec" method="POST">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Service
+        <select name="service">
+          <option>Virtual assistant</option><option>Website development</option><option>Frontend development</option><option>Backend development</option><option>Business automation</option><option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send inquiry</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> BrightDesk Digital. All rights reserved.</div></footer>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const f = document.getElementById('f'), s = document.getElementById('status');
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  s.className = ''; s.textContent = 'Sending…';
+  try {
+    const r = await fetch(f.action, {method:'POST', body:new URLSearchParams(new FormData(f))});
+    const d = await r.json();
+    if (d.ok) { f.reset(); s.className = 'ok'; s.textContent = 'Thank you. Your inquiry was sent, and our team will reply soon.'; }
+    else throw new Error();
+  } catch (_) {
+    s.className = 'err'; s.textContent = 'The message could not be sent. Please try again or email us directly.';
+  }
+});
+</script>
+</body>
+</html>
